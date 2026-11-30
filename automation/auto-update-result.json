@@ -2,6 +2,14 @@
   "autoUpdated": [],
   "needsReview": [
     {
+      "id": "surfshark",
+      "name": "Surfshark",
+      "reason": "Change of 50% exceeds 40% safety threshold -- manual verification required",
+      "currentStored": 1.99,
+      "detectedPrice": 1,
+      "field": "biennial"
+    },
+    {
       "id": "cyberghost",
       "name": "CyberGhost",
       "reason": "No price token found in $0.99-$6 range. Page may be JS-rendered, geo-locked, or behind a consent wall.",
