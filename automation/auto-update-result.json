@@ -1,41 +1,6 @@
 {
-  "autoUpdated": [
-    {
-      "id": "proton",
-      "name": "Proton VPN",
-      "field": "biennial",
-      "oldPrice": 2.99,
-      "newPrice": 3.49,
-      "currency": "$"
-    }
-  ],
-  "needsReview": [
-    {
-      "id": "surfshark",
-      "name": "Surfshark",
-      "reason": "Change of 50% exceeds 40% safety threshold -- manual verification required",
-      "currentStored": 1.99,
-      "detectedPrice": 1,
-      "field": "biennial"
-    },
-    {
-      "id": "cyberghost",
-      "name": "CyberGhost",
-      "reason": "No price token found in $0.99-$6 range. Page may be JS-rendered, geo-locked, or behind a consent wall.",
-      "currentStored": 2.03
-    }
-  ],
-  "skipped": [
-    {
-      "id": "express",
-      "name": "ExpressVPN",
-      "reason": "Target price $3 unchanged -- other tokens on page changed (promo/layout)"
-    },
-    {
-      "id": "pia",
-      "name": "Private Internet Access",
-      "reason": "Target price $2.03 unchanged -- other tokens on page changed (promo/layout)"
-    }
-  ],
+  "autoUpdated": [],
+  "needsReview": [],
+  "skipped": [],
   "autoUpdateEnabled": true
 }
